@@ -1,0 +1,52 @@
+[
+    {
+        "Name": "Amit",
+        "Branch": "CSE",
+        "Marks": 85
+    },
+    {
+        "Name": "Rahul",
+        "Branch": "ECE",
+        "Marks": 72
+    },
+    {
+        "Name": "Priya",
+        "Branch": "CSE",
+        "Marks": 90
+    },
+    {
+        "Name": "Neha",
+        "Branch": "IT",
+        "Marks": 88
+    },
+    {
+        "Name": "Rohan",
+        "Branch": "ECE",
+        "Marks": 65
+    },
+    {
+        "Name": "Anjali",
+        "Branch": "IT",
+        "Marks": 95
+    },
+    {
+        "Name": "Vikas",
+        "Branch": "CSE",
+        "Marks": 78
+    },
+    {
+        "Name": "Sneha",
+        "Branch": "ECE",
+        "Marks": 68
+    },
+    {
+        "Name": "Karan",
+        "Branch": "IT",
+        "Marks": 79
+    },
+    {
+        "Name": "Pooja",
+        "Branch": "CSE",
+        "Marks": 72
+    }
+]

@@ -1,0 +1,16 @@
+Transaction_ID,Product,Category,Region,Quantity,Unit_Price,Total_Sales
+1,Laptop,Electronics,North,2.0,50000.0,100000.0
+2,Mobile,Electronics,South,3.0,15000.0,45000.0
+3,Keyboard,Accessories,East,5.0,800.0,4000.0
+4,Mouse,Accessories,West,4.0,500.0,2000.0
+5,Laptop,Electronics,North,3.0,50000.0,150000.0
+6,Mobile,Electronics,South,2.0,15000.0,30000.0
+7,Keyboard,Accessories,East,6.0,800.0,4800.0
+8,Mouse,Accessories,West,3.0,15000.0,45000.0
+9,Laptop,Electronics,North,1.0,50000.0,50000.0
+10,Mobile,Electronics,South,4.0,15000.0,60000.0
+11,Keyboard,Accessories,East,5.0,800.0,4000.0
+12,Mouse,Accessories,West,2.0,500.0,1000.0
+13,Laptop,Electronics,North,3.0,50000.0,150000.0
+14,Mobile,Electronics,South,2.0,15000.0,30000.0
+15,Keyboard,Accessories,East,4.0,800.0,3200.0
